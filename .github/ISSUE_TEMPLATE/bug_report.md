@@ -1,42 +1,49 @@
 ---
 name: Bug Report
-about: Something is broken or behaving unexpectedly
-title: "fix: <short description of the bug>"
-labels: ["bug"]
-assignees: ""
+about: A query is wrong, the schema has an error, or something doesn't work as expected
+title: "[BUG] "
+labels: bug
+assignees: ''
 ---
 
-## Description
+## What grade / lesson is this in?
 
-<!-- A clear and concise description of the bug. -->
+e.g. Grade 3 — Lesson 1: Joins
 
-## Steps to Reproduce
+## What did you expect to happen?
 
-1. 
-2. 
-3. 
+A clear description of what the correct behaviour or result should be.
 
-## Expected Behaviour
+## What actually happened?
 
-<!-- What should have happened? -->
-
-## Actual Behaviour
-
-<!-- What actually happened? Include any error messages or stack traces. -->
+Describe the error or unexpected result. If you got an error message, paste it here:
 
 ```
-Paste error output here
+-- paste error message here
 ```
 
-## Environment
+## The query causing the issue
 
-| Field | Value |
-|---|---|
-| OS | |
-| Python version | |
-| Package version | |
-| Relevant dependencies | |
+```sql
+-- paste the query here
+```
 
-## Additional Context
+## Your database engine
 
-<!-- Screenshots, logs, related issues, or anything else relevant. -->
+- [ ] DuckDB
+- [ ] PostgreSQL
+- [ ] MySQL
+- [ ] SQL Server
+- [ ] Snowflake
+- [ ] Other: ___________
+
+## Steps to reproduce
+
+1. Run `Create_Database.sql`
+2. Open `Exercises/Grade_X/exercises.sql`
+3. Run exercise X.Y
+4. See error
+
+## Additional context
+
+Any other information that might help — screenshots, engine version, OS etc.

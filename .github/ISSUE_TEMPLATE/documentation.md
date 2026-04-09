@@ -1,21 +1,25 @@
 ---
-name: Documentation Issue
-about: Something in the docs is missing, wrong, or unclear
-title: "docs: <short description>"
-labels: ["documentation"]
-assignees: ""
+name: Documentation / Improvement
+about: A typo, unclear wording, missing setup step, or general improvement
+title: "[DOCS] "
+labels: documentation
+assignees: ''
 ---
 
-## What's the Issue?
+## What needs improving?
 
-<!-- Is something missing, incorrect, or unclear? Where? -->
+Describe what is unclear, incorrect, or missing.
 
-**File / section affected:**
+## Where is it?
 
-## Suggested Improvement
+e.g. `Resources/tips.md` — Grade 5 section  
+e.g. `README.md` — Getting Started step 3  
+e.g. `Exercises/Grade_2/exercises.sql` — Exercise 2.3 comment
 
-<!-- What should the documentation say or include? -->
+## Suggested fix
 
-## Additional Context
+What should it say instead? You can paste a corrected version here, or just describe the change.
 
-<!-- Any links, references, or further detail. -->
+## Additional context
+
+Any other notes — screenshots, links, etc.

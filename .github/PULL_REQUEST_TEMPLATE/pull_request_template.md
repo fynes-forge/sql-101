@@ -1,67 +1,41 @@
-## Summary
+## What does this PR do?
 
-<!-- A concise description of what this PR does and why. -->
+<!-- A short summary of your change. -->
 
-Closes #<!-- issue number -->
+## Type of change
 
----
+- [ ] Bug fix (a broken query, wrong column name, schema error)
+- [ ] New exercise(s)
+- [ ] Documentation / wording improvement
+- [ ] Dialect support (MySQL / SQL Server / Snowflake note)
+- [ ] Other: ___________
 
-## Type of Change
+## Related issue
 
-- [ ] Bug fix (`fix:`)
-- [ ] New feature (`feat:`)
-- [ ] Documentation update (`docs:`)
-- [ ] Refactor (`refactor:`)
-- [ ] Chore / dependency update (`chore:`)
-- [ ] Breaking change (adds `!` after type, e.g. `feat!:`)
+<!-- If this closes an issue, link it here: -->
+Closes #
 
----
+## Changes made
 
-## Changes Made
+<!-- List the files changed and what was updated. -->
 
-<!-- List the key changes. Be specific — reviewers should be able to understand the scope without reading every line. -->
+- `Exercises/Grade_X/exercises.sql` — 
+- `Resources/` — 
+- Other — 
 
-- 
-- 
-- 
+## SQL tested on
 
----
+- [ ] DuckDB
+- [ ] PostgreSQL
+- [ ] MySQL
+- [ ] SQL Server
+- [ ] Snowflake
+- [ ] N/A (docs only)
 
-## Testing
+## Checklist
 
-<!-- Describe how you tested this. -->
-
-- [ ] Added / updated unit tests
-- [ ] All existing tests pass locally (`pytest`)
-- [ ] Tested manually — describe how:
-
----
-
-## Code Quality
-
-- [ ] `ruff check .` passes
-- [ ] `ruff format .` applied
-- [ ] `mypy src/` passes
-- [ ] No `print()` statements left in production code
-- [ ] No hardcoded secrets or credentials
-- [ ] Docstrings added for new public functions / classes
-
----
-
-## Documentation
-
-- [ ] README updated (if behaviour changed)
-- [ ] CHANGELOG.md updated under `[Unreleased]`
-- [ ] GETTING_STARTED.md updated (if setup steps changed)
-
----
-
-## Screenshots / Output
-
-<!-- If applicable, paste terminal output, test results, or screenshots. -->
-
----
-
-## Notes for Reviewer
-
-<!-- Anything the reviewer should pay particular attention to, or context that isn't obvious from the code. -->
+- [ ] I have read `CONTRIBUTING.md`
+- [ ] My SQL runs without errors against `Resources/Create_Database.sql`
+- [ ] Exercise questions follow the existing comment style (`-- Exercise X.Y`, `-- YOUR QUERY HERE:`)
+- [ ] I have not included answer queries in exercise files
+- [ ] One logical change per PR
